@@ -1,0 +1,15 @@
+/dist/
+/bin/
+/obj/
+.vs/
+*.user
+*.suo
+*.pdb
+*.ppt*
+*.doc*
+*.tif
+*.tiff
+*.png
+*.zip
+*.exe
+*.dll
